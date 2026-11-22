@@ -12,7 +12,15 @@
 **Deployment:** Docker, Docker Compose, Railway deployment work
 
 ---
+**Live Demo:** [VAYORA Environmental Intelligence](https://vayora-l51s.onrender.com/)
 
+### Front UI
+![Front UI](./Image/frontUI.jpg)
+
+### Left Side
+![Left Side](./Image/LEFT%20SIDE.jpg)
+---
+---
 # 1. Executive Summary
 
 ## 1.1 About VAYORA
